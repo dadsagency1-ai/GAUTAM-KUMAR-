@@ -4,9 +4,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ed3675">
+<meta name="theme-color" content="#090b18">
 
-<title>❤️ Welcome to Our Friends Group!</title>
+<title>SS CONGRESS | Official Channel</title>
+
+<!-- META PIXEL -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];
+t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '1715274183270156');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1715274183270156&ev=PageView&noscript=1"/>
+</noscript>
+<!-- END META PIXEL -->
 
 <style>
 * {
@@ -17,127 +41,134 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #fff0f5, #ffd6e5, #fff5f8);
-    color: #333;
+    background: linear-gradient(135deg,#090b18,#151a32,#090b18);
+    color: #fff;
     min-height: 100vh;
-    padding: 25px 15px;
+    text-align: center;
 }
 
 .container {
-    max-width: 500px;
-    width: 100%;
-    margin: 20px auto;
-    background: #fff;
-    border-radius: 24px;
-    padding: 30px 23px;
-    text-align: center;
-    box-shadow: 0 12px 35px rgba(220, 40, 100, 0.16);
-    border: 1px solid #ffc6da;
+    width: 92%;
+    max-width: 520px;
+    margin: 35px auto;
+    padding: 28px 22px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.35);
 }
 
-.heart {
-    font-size: 65px;
-    margin-bottom: 12px;
+.logo {
+    font-size: 42px;
+    margin-bottom: 10px;
 }
 
 h1 {
-    font-size: 29px;
-    color: #e52e70;
-    line-height: 1.3;
-    margin-bottom: 15px;
+    color: #f5c542;
+    font-size: 34px;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
 }
 
 .subtitle {
-    font-size: 20px;
-    font-weight: bold;
-    color: #bd245b;
-    margin-bottom: 20px;
-}
-
-.description {
-    font-size: 15px;
-    line-height: 1.8;
-    color: #555;
+    color: #bfc8e8;
+    font-size: 14px;
     margin-bottom: 25px;
 }
 
-.section-title {
-    color: #e52e70;
+h2 {
+    color: #f5c542;
     font-size: 21px;
-    margin-bottom: 17px;
+    margin: 23px 0 12px;
+}
+
+p {
+    color: #e0e4f3;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.locations {
+    color: #f5c542;
+    font-weight: bold;
+    margin: 15px 0;
+    font-size: 14px;
 }
 
 .features {
-    background: #fff1f6;
-    border-radius: 16px;
-    padding: 20px;
-    margin-bottom: 25px;
     text-align: left;
+    background: rgba(255,255,255,0.05);
+    padding: 18px;
+    border-radius: 12px;
+    margin-top: 15px;
 }
 
 .features p {
-    font-size: 15px;
-    margin: 13px 0;
-    color: #444;
+    margin: 9px 0;
 }
 
-.invitation {
-    font-size: 19px;
-    font-weight: bold;
-    color: #d82968;
-    line-height: 1.6;
-    margin: 20px 0;
+.join-title {
+    margin-top: 25px;
+    font-size: 22px;
+    color: #fff;
 }
 
-.join-btn {
+.telegram-btn {
     display: block;
     width: 100%;
+    margin: 15px auto;
+    padding: 16px 12px;
+    border-radius: 10px;
+    background: #229ED9;
+    color: white;
     text-decoration: none;
-    background: linear-gradient(90deg, #ff5790, #e91e63);
-    color: #fff;
-    padding: 17px 12px;
-    border-radius: 50px;
-    font-size: 17px;
     font-weight: bold;
-    margin: 17px 0;
-    box-shadow: 0 6px 15px rgba(233, 30, 99, 0.2);
-    transition: 0.2s ease;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
 }
 
-.join-btn:hover {
-    transform: translateY(-3px);
-    background: linear-gradient(90deg, #e91e63, #c2185b);
+.telegram-btn:hover {
+    background: #168ac2;
+    transform: translateY(-2px);
 }
 
-.join-btn:nth-of-type(2) {
-    background: linear-gradient(90deg, #e91e63, #ad1457);
+.disclaimer {
+    margin-top: 28px;
+    padding: 16px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
 }
 
-.join-btn:nth-of-type(3) {
-    background: linear-gradient(90deg, #ff709f, #e53975);
+.disclaimer h3 {
+    color: #f5c542;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.disclaimer p {
+    font-size: 12px;
+    color: #bfc5d8;
+    line-height: 1.7;
+}
+
+.agency {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 12px;
+    color: #8992ad;
+}
+
+.agency a {
+    color: #f5c542;
+    text-decoration: none;
 }
 
 .footer {
-    border-top: 1px solid #ffd6e5;
-    padding-top: 18px;
-    margin-top: 25px;
+    margin-top: 18px;
+    color: #8992ad;
     font-size: 12px;
-    line-height: 1.9;
-    color: #777;
-}
-
-.footer a {
-    color: #d82968;
-    text-decoration: none;
-}
-
-@media(max-width: 400px) {
-    h1 {
-        font-size: 25px;
-    }
-    .container {
-        padding: 25px 17px;
-    }
 }
 </style>
 </head>
@@ -146,72 +177,107 @@ h1 {
 
 <div class="container">
 
-    <div class="heart">❤️</div>
+    <div class="logo">👑</div>
 
-    <h1>Welcome to Our Friends Group!</h1>
+    <h1>SS CONGRESS</h1>
 
     <div class="subtitle">
-        Make New Friends!
+        DAILY UPDATES • SINGLE JODI INFORMATION
     </div>
 
-    <p class="description">
-        Looking for new friends and interesting conversations?
-        Join our community to connect with new people, chat with
-        friends and enjoy entertaining videos.
+    <h2>Welcome to SS Congress Official Channel</h2>
+
+    <div class="locations">
+        Faridabad • Ghaziabad • Delhi • Gali • Disawar
+    </div>
+
+    <p>
+        अगर आप रोज़ाना गेम से जुड़ी जानकारी और अपडेट्स
+        एक ही जगह देखना चाहते हैं, तो SS Congress
+        Telegram Channel पर आपका स्वागत है।
     </p>
 
-    <h2 class="section-title">💬 What You Can Enjoy</h2>
+    <h2>What You Can Enjoy</h2>
 
     <div class="features">
-        <p>❤️ Make New Friends</p>
-        <p>💬 Chat With People</p>
-        <p>🎬 Enjoy Entertaining Videos</p>
-        <p>🤝 Connect With Like-Minded People</p>
+        <p>✅ Daily Information & Updates</p>
+        <p>✅ Single Jodi Related Updates</p>
+        <p>✅ Selected Number Information</p>
+        <p>✅ Regular Channel Updates</p>
     </div>
 
-    <div class="invitation">
-        ❤️ Don't Miss Out!
-        <br>
-        Be Part of Our Community Today.
-    </div>
+    <h2>Why Join SS Congress?</h2>
 
-    <p style="font-size:14px;color:#555;margin:15px 0;">
-        👇 CLICK BELOW TO JOIN OUR GROUP
+    <p>
+        हमारा उद्देश्य आपको एक ही प्लेटफॉर्म पर
+        नियमित जानकारी उपलब्ध कराना है, ताकि आप
+        आसानी से सभी अपडेट देख सकें।
     </p>
 
-    <!-- BUTTON 1 -->
-    <a class="join-btn"
+    <h2 class="join-title">
+        📲 Stay Connected With SS Congress
+    </h2>
+
+    <p>
+        नए अपडेट्स के लिए हमारे Telegram Channel से जुड़ें।
+    </p>
+
+    <!-- TELEGRAM BUTTON 1 -->
+    <a class="telegram-btn"
        href="https://t.me/+FM74dbkQSlo3ODA1"
        target="_blank"
-       rel="noopener noreferrer">
-       ❤️ JOIN GROUP NOW
+       rel="noopener noreferrer"
+       onclick="if(typeof fbq==='function') fbq('track','Lead');">
+       JOIN TELEGRAM CHANNEL
     </a>
 
-    <!-- BUTTON 2 -->
-    <a class="join-btn"
+    <!-- TELEGRAM BUTTON 2 -->
+    <a class="telegram-btn"
        href="https://t.me/+FM74dbkQSlo3ODA1"
        target="_blank"
-       rel="noopener noreferrer">
-       💬 JOIN OUR COMMUNITY
+       rel="noopener noreferrer"
+       onclick="if(typeof fbq==='function') fbq('track','Lead');">
+       JOIN NOW
     </a>
 
-    <!-- BUTTON 3 -->
-    <a class="join-btn"
+    <!-- TELEGRAM BUTTON 3 -->
+    <a class="telegram-btn"
        href="https://t.me/+FM74dbkQSlo3ODA1"
        target="_blank"
-       rel="noopener noreferrer">
-       🎉 CONNECT WITH FRIENDS
+       rel="noopener noreferrer"
+       onclick="if(typeof fbq==='function') fbq('track','Lead');">
+       GET DAILY UPDATES
     </a>
+
+    <p style="margin-top:15px;">
+        एक बार चैनल विज़िट करें और उपलब्ध जानकारी स्वयं देखें।
+    </p>
+
+    <!-- DISCLAIMER -->
+    <div class="disclaimer">
+        <h3>⚠️ Important Disclaimer</h3>
+        <p>
+        यह प्लेटफॉर्म केवल सामान्य जानकारी और मनोरंजन
+        के उद्देश्य से है। किसी भी नंबर या परिणाम की
+        गारंटी नहीं दी जाती। इसमें आर्थिक नुकसान का
+        जोखिम हो सकता है। 18 वर्ष से कम आयु के व्यक्तियों
+        के लिए नहीं। अपने क्षेत्र के लागू कानूनों का
+        पालन करें और जिम्मेदारी से निर्णय लें।
+        </p>
+    </div>
+
+    <!-- AD AGENCY CONTACT - TEXT ONLY -->
+    <div class="agency">
+        For Advertisement & Business Enquiries:
+        <a href="https://t.me/D_M_Ads_Agency"
+           target="_blank"
+           rel="noopener noreferrer">
+           @D_M_Ads_Agency
+        </a>
+    </div>
 
     <div class="footer">
-        <strong>18+ Users Only</strong>
-        <br>
-        Respect Everyone | Follow Group Rules
-        <br>
-        Protect Your Privacy & Personal Information.
-        <br><br>
-        This community is independently operated and
-        is not affiliated with Telegram.
+        © 2026 SS CONGRESS. All Rights Reserved.
     </div>
 
 </div>
